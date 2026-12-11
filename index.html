@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YÃªu NhÆ° - Má»™t cÆ¡ há»™i cho tÃ¬nh yÃªu</title>
+  <title>Yêu Như - Một cơ hội cho tình yêu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -15,18 +15,18 @@
     <source src="cho-chut.mp3" type="audio/mpeg">
   </audio>
 
-  <button class="music-control" id="musicControl" type="button" aria-label="PhÃ¡t nháº¡c">
-    <span class="music-icon">â™ª</span>
+  <button class="music-control" id="musicControl" type="button" aria-label="Phát nhạc">
+    <span class="music-icon">♪</span>
     <span class="music-text">
-      <small>Äang phÃ¡t</small>
-      <strong>Chá» ChÃºt - CONGB</strong>
+      <small>Đang phát</small>
+      <strong>Chờ Chút - CONGB</strong>
     </span>
-    <span class="collapse-icon" id="collapseIcon" aria-hidden="true">âˆ’</span>
+    <span class="collapse-icon" id="collapseIcon" aria-hidden="true">−</span>
   </button>
-  <div class="volume-panel" id="volumePanel" aria-label="Äiá»u khiá»ƒn Ã¢m lÆ°á»£ng">
-    <button class="volume-toggle" id="volumeToggle" type="button" aria-label="Thu thanh phÃ¡t nháº¡c">Ã—</button>
-    <span class="volume-speaker" aria-hidden="true">â™ª</span>
-    <input id="volumeSlider" type="range" min="0" max="100" value="60" aria-label="Ã‚m lÆ°á»£ng">
+  <div class="volume-panel" id="volumePanel" aria-label="Điều khiển âm lượng">
+    <button class="volume-toggle" id="volumeToggle" type="button" aria-label="Thu thanh phát nhạc">×</button>
+    <span class="volume-speaker" aria-hidden="true">♪</span>
+    <input id="volumeSlider" type="range" min="0" max="100" value="60" aria-label="Âm lượng">
   </div>
 
   <div class="stars" id="stars" aria-hidden="true"></div>
@@ -34,15 +34,15 @@
 
   <section class="intro" id="intro">
     <div class="intro-glow"></div>
-    <p class="intro-kicker" id="journeyKicker">HÃ nh trÃ¬nh bÃ­ máº­t</p>
-    <h2 id="journeyTitle">VÃ²ng quanh<br><span>nhá»¯ng Ä‘iá»u nhá» bÃ©</span></h2>
-    <p class="intro-copy" id="journeyCopy">Tráº£ lá»i thá»­ má»™t cÃ¢u há»i nhá» Ä‘á»ƒ xem Ä‘iá»u báº¥t ngá».</p>
-    <div class="journey-progress" id="journeyProgress" aria-label="Tiáº¿n trÃ¬nh hÃ nh trÃ¬nh">
+    <p class="intro-kicker" id="journeyKicker">Hành trình bí mật</p>
+    <h2 id="journeyTitle">Vòng quanh<br><span>những điều nhỏ bé</span></h2>
+    <p class="intro-copy" id="journeyCopy">Trả lời thử một câu hỏi nhỏ để xem điều bất ngờ.</p>
+    <div class="journey-progress" id="journeyProgress" aria-label="Tiến trình hành trình">
       <span class="active"></span><span></span><span></span>
     </div>
     <button class="open-letter" id="journeyButton" type="button">
-      <span>Báº¯t Ä‘áº§u hÃ nh trÃ¬nh</span>
-      <b>â™¥</b>
+      <span>Bắt đầu hành trình</span>
+      <b>♥</b>
     </button>
   </section>
 
@@ -53,47 +53,47 @@
     <div class="corner corner-br"></div>
 
     <div class="seal" aria-hidden="true">
-      <span>â™¥</span>
+      <span>♥</span>
     </div>
 
-    <div class="photo-frame" aria-label="ChÃ¹m phÃ¡o hoa vÃ  trÃ¡i tim">
+    <div class="photo-frame" aria-label="Chùm pháo hoa và trái tim">
       <div class="firework firework-one"></div>
       <div class="firework firework-two"></div>
       <div class="couple">
-        <span class="person person-one">â—<i></i></span>
-        <span class="person-heart">â™¥</span>
-        <span class="person person-two">â—<i></i></span>
+        <span class="person person-one">●<i></i></span>
+        <span class="person-heart">♥</span>
+        <span class="person person-two">●<i></i></span>
       </div>
     </div>
 
-    <p class="eyebrow">Gá»­i ngÆ°á»i anh thÆ°Æ¡ng nháº¥t</p>
-    <h1>LÃ m ngÆ°á»i yÃªu anh nhÃ©?</h1>
+    <p class="eyebrow">Gửi người anh thương nhất</p>
+    <h1>Làm người yêu anh nhé?</h1>
     <div class="message">
-      <p>Tá»« khi em xuáº¥t hiá»‡n, tháº¿ giá»›i cá»§a anh bá»—ng trá»Ÿ nÃªn rá»±c rá»¡ hÆ¡n.</p>
-      <p>Anh khÃ´ng cáº§n má»™t cÃ¢u tráº£ lá»i hoÃ n háº£o â€” chá»‰ cáº§n má»™t cÆ¡ há»™i Ä‘á»ƒ yÃªu em, chÄƒm em vÃ  cÃ¹ng em viáº¿t nÃªn cÃ¢u chuyá»‡n cá»§a riÃªng hai ta.</p>
+      <p>Từ khi em xuất hiện, thế giới của anh bỗng trở nên rực rỡ hơn.</p>
+      <p>Anh không cần một câu trả lời hoàn hảo — chỉ cần một cơ hội để yêu em, chăm em và cùng em viết nên câu chuyện của riêng hai ta.</p>
     </div>
 
-    <div class="promise-row" aria-label="Nhá»¯ng lá»i há»©a">
-      <span>LuÃ´n nghe em</span>
-      <span>LuÃ´n á»§ng há»™ em</span>
-      <span>LuÃ´n á»Ÿ Ä‘Ã¢y</span>
+    <div class="promise-row" aria-label="Những lời hứa">
+      <span>Luôn nghe em</span>
+      <span>Luôn ủng hộ em</span>
+      <span>Luôn ở đây</span>
     </div>
 
     <div class="buttons" id="buttonArea">
       <button class="yes" id="yesButton" type="button">
-        <span>Em Ä‘á»“ng Ã½</span>
-        <b>â™¥</b>
+        <span>Em đồng ý</span>
+        <b>♥</b>
       </button>
-      <button class="no" id="noButton" type="button">KhÃ´ng nha</button>
+      <button class="no" id="noButton" type="button">Không nha</button>
     </div>
   </main>
 
   <div class="celebration" id="celebration" role="dialog" aria-modal="true" aria-labelledby="celebrationTitle">
     <div class="celebration-card">
-      <div class="big-heart">â™¥</div>
-      <h2 id="celebrationTitle">Anh biáº¿t mÃ !</h2>
-      <p>HÃ´m nay anh lÃ  ngÆ°á»i háº¡nh phÃºc nháº¥t tháº¿ giá»›i ðŸ¥°</p>
-      <button id="closeButton" type="button">Ã”m má»™t cÃ¡i &lt;3</button>
+      <div class="big-heart">♥</div>
+      <h2 id="celebrationTitle">Anh biết mà!</h2>
+      <p>Hôm nay anh là người hạnh phúc nhất thế giới 🥰</p>
+      <button id="closeButton" type="button">Ôm một cái &lt;3</button>
     </div>
   </div>
 
